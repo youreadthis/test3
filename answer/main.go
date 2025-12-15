@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fmt";
+	"fmt"
 )
 
 func work(x int) int{
@@ -16,7 +16,6 @@ func convert(s int64) uint16 {
 func main() {
 	var task int8 
 	fmt.Scan(task)
-
 	switch task{
 		case 1:
 			for i := 0; i < 10; i++{
