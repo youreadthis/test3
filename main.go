@@ -3,16 +3,18 @@ package main
 import (
 	"fmt";
 )
-func add_stars(s string) string {
-	if len(s) == 1 {
-		return s
-	} else {
-		return s[0:1] + "*" + add_stars(s[1:])
-	}
+
+
+
+func convert(s int64) uint16 {
+	return uint16(s)
 }
 
 func main() {
-	var st string
-	fmt.Scan(&st)
-	fmt.Print(add_stars(st))
+	var task int8 
+	fmt.Scan(task)
+	switch task{
+		case 2:
+			fmt.Println(convert(-1000))
+	}
 }
