@@ -5,8 +5,8 @@ import (
 )
 
 func main() {
-	var x int8 
+	var x int 
 	fmt.Scan(x)
-	if (x > 4) {fmt.Scan(x+1)}
-	fmt.Scan(x-1)
+	if (x > 4) {fmt.Println(x+1)}
+	fmt.Println(x-1)
 }
